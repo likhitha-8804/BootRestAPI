@@ -62,6 +62,10 @@ public class PublicController {
 		return new ResponseEntity<String> ("Public deleted Successfully!.",HttpStatus.OK);
 		
 	}
+	// Hello World
+	public String greetHello() {
+		return "Hello World";
+	}
 	
 	
 	
